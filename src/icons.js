@@ -1,0 +1,22 @@
+const lines={
+  more:'M5 12h.01m7 0h.01m7 0h.01',
+  cube:'M12 2 3 7v10l9 5 9-5V7l-9-5Z M3 7l9 5 9-5 M12 12v10',
+  undo:'M9 14 4 9l5-5 M4 9h10a5 5 0 0 1 0 10h-3',
+  redo:'m15 14 5-5-5-5 m5 5H10a5 5 0 0 0 0 10h3',
+  moon:'M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z',
+  sun:'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5 M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',
+  down:'m6 9 6 6 6-6', arrow:'m5 12 14 0m-6-6 6 6-6 6', download:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
+  layers:'m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 4 9 5 9-5',
+  box:'M4 5h16v14H4z M7 8h2m6 0h2M7 16h2m6 0h2', text:'M4 7V4h16v3m-8-3v16m-4 0h8', ring:'M19 12a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-4 0a3 3 0 1 0-6 0 3 3 0 0 0 6 0Z',
+  grid:'M4 4h16v16H4z M4 9h16M4 15h16M9 4v16m6-16v16', camera:'M4 7h4l2-3h4l2 3h4v13H4z M15 13a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
+  top:'M4 4h16v16H4z M7 7h10v10H7z', side:'M3 9h18v6H3z', target:'M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5 M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
+  reset:'M3 11a9 9 0 1 1 2 7 M3 4v7h7', eye:'M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Zm13 0a3 3 0 1 0-6 0 3 3 0 0 0 6 0Z',
+  panel:'M3 4h18v16H3z M15 4v16', info:'M12 11v6m0-10v.1 M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0Z',
+  settings:'M4 6h16M4 12h16M4 18h16m-5-14v4m-6 2v4m6 2v4', folder:'M3 7V4h6l2 3h10v13H3z',
+  check:'m5 12 4 4L19 6', x:'m6 6 12 12M18 6 6 18', upload:'M12 16V4m-5 5 5-5 5 5M4 16v4h16v-4',
+  rounded:'M6 5h12a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z',
+  pill:'M9 5h6a7 7 0 0 1 0 14H9A7 7 0 0 1 9 5Z',ellipse:'M22 12c0 3.9-4.5 7-10 7S2 15.9 2 12 6.5 5 12 5s10 3.1 10 7Z',
+  hex:'M7 4h10l5 8-5 8H7l-5-8 5-8Z',oct:'M7 3h10l4 4v10l-4 4H7l-4-4V7z',tag:'M2 9l5-5h15v16H7l-5-5Z',shield:'M3 4h18v7c0 5-4 8-9 11-5-3-9-6-9-11Z',
+  mouse:'M6 8a6 6 0 0 1 12 0v8a6 6 0 0 1-12 0V8Zm6-4v6',
+}
+export const svg=(name,size=18)=>`<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${lines[name]||lines.cube}"/></svg>`
